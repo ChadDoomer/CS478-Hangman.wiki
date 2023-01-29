@@ -4,6 +4,7 @@ We plan on creating a game based off of Hangman and the popular online game of W
 A major focus on this project will be the style and look of the game to make it as visually appealing as possible. We aim to have animations for the executioner whenever there is an incorrect guess, the doctor whenever a life is restored, and the blood gauge going down or filling up. We aim to go for a dark, gothic theme in the style of Darkest Dungeon or Dark Souls.
 
 # Requirements
-
+This project will be done in Unity utilizing C# as the programming language. On top of this, at least one of us will need to have skills in graphic design or pixel art creation in order to acquire the style that we want.
 
 # Feasibility
+We believe that we will be able to accomplish our goal and build the project in the allotted time. All of us have experience with C# due to the previous courses in our major. Since our project is similar to multiple popular games, we should be able to find a plethora of resources and videos that would be able to aid us in our project. Adam is familiar with Unity and has people who are artistic and can help with the pixel art designs.
