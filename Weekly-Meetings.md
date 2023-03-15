@@ -1,10 +1,10 @@
 # 1/26/23
-1 hour
-None Absent
+## 1 hour
+### None Absent
 We have filled out and signed the team contract. We are working on the project proposal and we plan to work on the project presentation.
 # 2/2/23
-1 hour
-None Absent
+## 1 hour
+### None Absent
 We have completed the project proposal and the project presentation. We are working on hammering out the details to the project.
 # 2/9/23
 1 hour
