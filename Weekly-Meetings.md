@@ -26,3 +26,11 @@ We reviewed for the exam and brainstormed on where we could start with the codin
 ### 1 hour
 ### Luke Absent
 We met over spring break to compare our Lab 5 assignments and touch base on where each of us are at in regards to the project.
+# 3/16/23
+### 1 hour
+### Luke absent
+We met to discuss each of our individual coding duties and to set some goals in regards to what we want done and when. We decided that Adam would handle the base "Wordle" game, Yahor would work on the start screen and other core game assets, and Luke would handle the sprites and animations.
+# 3/23/23
+### 1 hour
+### None absent
+We met to touch base on where we were after being assigned certain duties. Adam was about halfway done with the gameplay, Yahor has started on the start screen script, and Luke imported some assets that we can start playing around with.
