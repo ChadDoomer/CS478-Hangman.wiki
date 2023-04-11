@@ -34,3 +34,11 @@ We met to discuss each of our individual coding duties and to set some goals in 
 ### 1 hour
 ### None absent
 We met to touch base on where we were after being assigned certain duties. Adam was about halfway done with the gameplay, Yahor has started on the start screen script, and Luke imported some assets that we can start playing around with.
+# 3/30/23
+### 1 hour
+### None absent
+We met in order to finalize some aspects of the project presentation and got the game ready for the demo. Adam finished up coding the Wordle gameplay.
+# 4/6/23
+### 1 hour
+### Luke and Yahor absent
+Adam implemented the blood meter system and started on the coin implementation. Next, Adam will work on the doctor and linking that to the coins.
